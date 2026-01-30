@@ -2,26 +2,26 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Example Site</title>
-        <link>http://localhost:57241/</link>
+        <link>http://localhost:1313/</link>
         <description>Recent content on Example Site</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en</language>
         <copyright>Example Person</copyright>
-        <lastBuildDate>Fri, 09 Oct 2020 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:57241/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Fri, 09 Oct 2020 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>Archives</title>
-        <link>http://localhost:57241/archives/</link>
+        <link>http://localhost:1313/archives/</link>
         <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:57241/archives/</guid>
+        <guid>http://localhost:1313/archives/</guid>
         <description></description>
         </item>
         <item>
         <title>Markdown Syntax Guide</title>
-        <link>http://localhost:57241/p/markdown-syntax-guide/</link>
+        <link>http://localhost:1313/p/markdown-syntax-guide/</link>
         <pubDate>Mon, 11 Mar 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:57241/p/markdown-syntax-guide/</guid>
-        <description>&lt;img src="http://localhost:57241/p/markdown-syntax-guide/pawel-czerwinski-8uZPynIu-rQ-unsplash.jpg" alt="Featured image of post Markdown Syntax Guide" /&gt;&lt;p&gt;This article offers a sample of basic Markdown syntax that can be used in Hugo content files, also it shows whether basic HTML elements are decorated with CSS in a Hugo theme.&lt;/p&gt;
+        <guid>http://localhost:1313/p/markdown-syntax-guide/</guid>
+        <description>&lt;img src="http://localhost:1313/p/markdown-syntax-guide/pawel-czerwinski-8uZPynIu-rQ-unsplash.jpg" alt="Featured image of post Markdown Syntax Guide" /&gt;&lt;p&gt;This article offers a sample of basic Markdown syntax that can be used in Hugo content files, also it shows whether basic HTML elements are decorated with CSS in a Hugo theme.&lt;/p&gt;
 &lt;h2 id=&#34;headings&#34;&gt;Headings
 &lt;/h2&gt;&lt;p&gt;The following HTML &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt;—&lt;code&gt;&amp;lt;h6&amp;gt;&lt;/code&gt; elements represent six levels of section headings. &lt;code&gt;&amp;lt;h1&amp;gt;&lt;/code&gt; is the highest section level while &lt;code&gt;&amp;lt;h6&amp;gt;&lt;/code&gt; is the lowest.&lt;/p&gt;
 &lt;h1 id=&#34;h1&#34;&gt;H1
@@ -247,11 +247,11 @@
         </item>
         <item>
         <title>Placeholder Text</title>
-        <link>http://localhost:57241/p/placeholder-text/</link>
+        <link>http://localhost:1313/p/placeholder-text/</link>
         <pubDate>Sat, 09 Mar 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:57241/p/placeholder-text/</guid>
-        <description>&lt;img src="http://localhost:57241/p/placeholder-text/matt-le-SJSpo9hQf7s-unsplash.jpg" alt="Featured image of post Placeholder Text" /&gt;&lt;p&gt;Lorem est tota propiore conpellat pectoribus de pectora summo.&lt;/p&gt;
+        <guid>http://localhost:1313/p/placeholder-text/</guid>
+        <description>&lt;img src="http://localhost:1313/p/placeholder-text/matt-le-SJSpo9hQf7s-unsplash.jpg" alt="Featured image of post Placeholder Text" /&gt;&lt;p&gt;Lorem est tota propiore conpellat pectoribus de pectora summo.&lt;/p&gt;
 &lt;p&gt;Redit teque digerit hominumque toris verebor lumina non cervice subde tollit usus habet Arctonque, furores quas nec ferunt. Quoque montibus nunc caluere tempus inhospita parcite confusaque translucet patri vestro qui optatis lumine cognoscere flos nubis! Fronde ipsamque patulos Dryopen deorum.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Exierant elisi ambit vivere dedere&lt;/li&gt;
@@ -278,10 +278,10 @@
         </item>
         <item>
         <title>Math Typesetting</title>
-        <link>http://localhost:57241/p/math-typesetting/</link>
+        <link>http://localhost:1313/p/math-typesetting/</link>
         <pubDate>Fri, 08 Mar 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:57241/p/math-typesetting/</guid>
+        <guid>http://localhost:1313/p/math-typesetting/</guid>
         <description>&lt;p&gt;Mathematical notation in a Hugo project can be enabled by using third party JavaScript libraries.&lt;/p&gt;
 &lt;p&gt;In this example we will be using &lt;a class=&#34;link&#34; href=&#34;https://katex.org/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;KaTeX&lt;/a&gt;&lt;/p&gt;
@@ -320,11 +320,11 @@ $$</description>
         </item>
         <item>
         <title>Emoji Support</title>
-        <link>http://localhost:57241/p/emoji-support/</link>
+        <link>http://localhost:1313/p/emoji-support/</link>
         <pubDate>Tue, 05 Mar 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:57241/p/emoji-support/</guid>
-        <description>&lt;img src="http://localhost:57241/p/emoji-support/the-creative-exchange-d2zvqp3fpro-unsplash.jpg" alt="Featured image of post Emoji Support" /&gt;&lt;p&gt;Emoji can be enabled in a Hugo project in a number of ways.&lt;/p&gt;
+        <guid>http://localhost:1313/p/emoji-support/</guid>
+        <description>&lt;img src="http://localhost:1313/p/emoji-support/the-creative-exchange-d2zvqp3fpro-unsplash.jpg" alt="Featured image of post Emoji Support" /&gt;&lt;p&gt;Emoji can be enabled in a Hugo project in a number of ways.&lt;/p&gt;
 &lt;p&gt;The &lt;a class=&#34;link&#34; href=&#34;https://gohugo.io/functions/emojify/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;&lt;code&gt;emojify&lt;/code&gt;&lt;/a&gt; function can be called directly in templates or &lt;a class=&#34;link&#34; href=&#34;https://gohugo.io/templates/shortcode-templates/#inline-shortcodes&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;Inline Shortcodes&lt;/a&gt;.&lt;/p&gt;
@@ -351,10 +351,10 @@ $$</description>
         </item>
         <item>
         <title>About</title>
-        <link>http://localhost:57241/about/</link>
+        <link>http://localhost:1313/about/</link>
         <pubDate>Thu, 28 Feb 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:57241/about/</guid>
+        <guid>http://localhost:1313/about/</guid>
         <description>&lt;p&gt;Written in Go, Hugo is an open source static site generator available under the &lt;a class=&#34;link&#34; href=&#34;https://github.com/gohugoio/hugo/blob/master/LICENSE&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
     &gt;Apache License 2.0.&lt;/a&gt; Hugo supports TOML, YAML and JSON data file types, Markdown and HTML content files and uses shortcodes to add rich content. Other notable features are taxonomies, multilingual mode, image processing, custom output formats, HTML/CSS/JS minification and support for Sass SCSS workflows.&lt;/p&gt;
 &lt;p&gt;Hugo makes use of a variety of open source projects including:&lt;/p&gt;
@@ -378,11 +378,223 @@ $$</description>
 </description>
         </item>
         <item>
-        <title>Links</title>
-        <link>http://localhost:57241/links/</link>
+        <title></title>
+        <link>http://localhost:1313/p/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:57241/links/</guid>
+        <guid>http://localhost:1313/p/</guid>
+        <description>&lt;h1 id=&#34;这是关于typora的使用的说明&#34;&gt;这是关于typora的使用的说明
+&lt;/h1&gt;&lt;h2 id=&#34;首先是关于它的介绍&#34;&gt;首先是关于它的介绍
+&lt;/h2&gt;&lt;p&gt;​        Typora为读者和作者提供了无缝的体验。它删除了预览窗口，模式切换器，标记源代码的语法符号，以及所有其他不必要的干扰。相反，它提供了一个真正的实时预览功能，以帮助您专注于内容本身。&lt;/p&gt;
+&lt;p&gt;​         网址：&lt;a class=&#34;link&#34; href=&#34;https://typora.io/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;Typora — simple yet powerful Markdown reader.&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;基本的快捷键如下&#34;&gt;基本的快捷键如下
+&lt;/h2&gt;&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;功能&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;快捷键&lt;/th&gt;
+          &lt;th style=&#34;text-align: center&#34;&gt;语法/操作&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;标题1-6级&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+1~6&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;# 到 ###### + 空格&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;加粗&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+B&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;&lt;strong&gt;文本&lt;/strong&gt; 或 &lt;strong&gt;文本&lt;/strong&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;斜体&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+I&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;&lt;em&gt;文本&lt;/em&gt; 或 &lt;em&gt;文本&lt;/em&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;删除线&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Alt+Shift+5&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;&lt;del&gt;文本&lt;/del&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;高亮&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;无默认&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;==文本==（需在偏好开启）&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;下划线&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+U&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;&lt;u&gt;文本&lt;/u&gt;（非标准 MD）&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;代码块&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+Shift+K&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;```语言回车，支持语法高亮&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;行内代码&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+`&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;&lt;code&gt;代码&lt;/code&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;公式块&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+Shift+M&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;$$回车，LaTeX语法&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;表格&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+T&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;弹出插入表格面板，Tab/Enter移动单元格&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;链接&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+K&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;&lt;a class=&#34;link&#34; href=&#34;%e9%93%be%e6%8e%a5&#34; &gt;文本&lt;/a&gt;，支持快捷键插入&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;图片&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+Shift+I&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;拖拽/粘贴，可配置本地/云存储&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;无序列表&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+Shift+8&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;-/+/* + 空格，Tab缩进降级&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;有序列表&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+Shift+7&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;1. + 空格，自动递增&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;任务列表&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;无默认&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;- [ ] 未完成 / - [x] 完成&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;引用&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+Shift+Q&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;&amp;gt; + 空格，支持嵌套 &amp;raquo;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;目录&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;无默认&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;[toc] 回车，自动生成大纲&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;查找替换&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;Ctrl+H&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;支持正则匹配&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;专注模式&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;F8&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;高亮当前段落&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;全屏&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;F11&lt;/td&gt;
+          &lt;td style=&#34;text-align: center&#34;&gt;沉浸式编辑&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;二格式优化与排版技巧&#34;&gt;二、格式优化与排版技巧
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;列表嵌套&lt;/strong&gt;：Tab 降级、Shift+Tab 升级，最多支持6级嵌套，适合学术层级梳理。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;硬换行&lt;/strong&gt;：末尾加两个空格+回车，避免段落合并；软换行直接回车（部分主题生效）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;特殊符号&lt;/strong&gt;：
+&lt;ul&gt;
+&lt;li&gt;表情：:smile: 等，输入:自动提示&lt;/li&gt;
+&lt;li&gt;上标/下标：^文本^ / &lt;del&gt;文本&lt;/del&gt;（如 X^2^ / H&lt;del&gt;2&lt;/del&gt;O）&lt;/li&gt;
+&lt;li&gt;脚注：[^1] 标注，文末[^1]: 补充内容&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;分割线&lt;/strong&gt;：&amp;mdash; 或 *** 或 ___ + 回车，快速分隔章节。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;数学公式&lt;/strong&gt;：支持行内 $公式$ 和块级 $$公式$$，可输入复杂矩阵、积分等。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;三视图与导航长文档管理&#34;&gt;三、视图与导航（长文档管理）
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;大纲视图&lt;/strong&gt;：视图→大纲，实时显示标题层级，点击跳转。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;目录生成&lt;/strong&gt;：[toc] 自动提取标题，更新后刷新即可同步。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;专注/打字机模式&lt;/strong&gt;：F8 高亮当前段，F9 打字机模式（光标居中），减少干扰。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;侧边栏&lt;/strong&gt;：Ctrl+Shift+L 切换显示，支持文件树与大纲切换。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;快速跳转&lt;/strong&gt;：Ctrl+Home/End 到文档首尾；Ctrl+G 输入行号跳转。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;四图片与资源管理学术技术笔记刚需&#34;&gt;四、图片与资源管理（学术/技术笔记刚需）
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;本地路径配置&lt;/strong&gt;：偏好→图像→设置“复制到指定文件夹”，避免路径失效。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;云存储自动上传&lt;/strong&gt;：安装 PicGo 插件，支持阿里云/腾讯云/七牛云，粘贴图片自动上传并替换链接。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;图片缩放&lt;/strong&gt;：选中图片→右键→缩放，或直接编辑 HTML 标签 &lt;img src=&#34;&#34; width=&#34;300&#34;&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;批量处理&lt;/strong&gt;：使用插件或脚本批量重命名/压缩图片，保持笔记体积精简。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;五高级功能与插件效率倍增&#34;&gt;五、高级功能与插件（效率倍增）
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;LaTeX 公式进阶&lt;/strong&gt;：支持多行公式、编号、交叉引用，适合学术论文撰写。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;图表嵌入&lt;/strong&gt;：
+&lt;ul&gt;
+&lt;li&gt;Mermaid：```mermaid 写流程图/时序图/甘特图&lt;/li&gt;
+&lt;li&gt;PlantUML：需安装插件，支持复杂UML绘图&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;HTML 嵌入&lt;/strong&gt;：用 &lt;div&gt; &lt;span&gt; 等标签实现复杂排版（如分栏、自定义样式）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;插件推荐&lt;/strong&gt;：
+&lt;ul&gt;
+&lt;li&gt;PicGo：图片自动上传&lt;/li&gt;
+&lt;li&gt;Code Block Pro：代码块增强（行号、复制按钮）&lt;/li&gt;
+&lt;li&gt;Table Enhancer：表格排序/筛选&lt;/li&gt;
+&lt;li&gt;Mathpix：截图转 LaTeX 公式&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;六主题定制与个性化&#34;&gt;六、主题定制与个性化
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;切换主题&lt;/strong&gt;：视图→主题，内置 Github/Night 等，支持第三方 CSS 主题。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;自定义 CSS&lt;/strong&gt;：偏好→外观→打开主题文件夹，修改或添加 .css 文件，如调整字体、颜色、行距。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;字体设置&lt;/strong&gt;：偏好→外观→字体，推荐学术笔记用：正文 Times New Roman/宋体，代码 Consolas/Monaco。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;七导出与协作成果交付&#34;&gt;七、导出与协作（成果交付）
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;导出格式&lt;/strong&gt;：文件→导出，支持 PDF（可带书签）、Word、HTML、EPUB、LaTeX 等。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PDF 优化&lt;/strong&gt;：导出时选择“包含大纲”，方便学术论文导航。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;协作分享&lt;/strong&gt;：
+&lt;ul&gt;
+&lt;li&gt;保存为 MD 文件，跨平台兼容（VS Code、Obsidian 等均可打开）&lt;/li&gt;
+&lt;li&gt;导出为 HTML 后上传，或用 Git 版本控制多人协作&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;八效率与避坑指南&#34;&gt;八、效率与避坑指南
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;自动保存&lt;/strong&gt;：偏好→编辑器→勾选“自动保存”，避免数据丢失。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;备份策略&lt;/strong&gt;：定期备份笔记文件夹，或使用云盘同步（如 OneDrive、Dropbox）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;语法检查&lt;/strong&gt;：注意符号后加空格（如 # 标题、- 列表），避免渲染异常。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;性能优化&lt;/strong&gt;：长文档关闭实时预览（视图→实时预览），减少卡顿；禁用不必要的插件。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;批量操作&lt;/strong&gt;：使用正则替换（Ctrl+H）批量修改格式，如统一标题样式、替换图片链接。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;九学术技术笔记专属技巧&#34;&gt;九、学术/技术笔记专属技巧
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;文献引用&lt;/strong&gt;：用脚注 [^1] 标注，文末统一列出参考文献，配合 Zotero 等工具导出 BibTeX 格式。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;代码块增强&lt;/strong&gt;：设置显示行号（偏好→Markdown→代码块），添加语言标识（如 ```python）确保高亮准确。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;公式编号&lt;/strong&gt;：用 LaTeX 语法 \tag{1} 手动编号，配合 crossref 插件实现交叉引用。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;版本对比&lt;/strong&gt;：用 Git 管理 MD 文件，通过 diff 工具对比不同版本的修改记录。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;十常见问题与解决&#34;&gt;十、常见问题与解决
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;图片显示异常&lt;/strong&gt;：检查路径是否正确，重新配置图像文件夹，或使用云存储自动上传。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;公式渲染失败&lt;/strong&gt;：确保 LaTeX 语法正确，更新 Typora 到最新版本，安装缺失的字体。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;主题不生效&lt;/strong&gt;：将 CSS 文件放入正确的主题文件夹，重启 Typora 后切换。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;快捷键冲突&lt;/strong&gt;：偏好→通用→高级→自定义快捷键，修改冲突按键。&lt;/li&gt;
+&lt;/ol&gt;
+</description>
+        </item>
+        <item>
+        <title>Links</title>
+        <link>http://localhost:1313/links/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/links/</guid>
         <description>&lt;p&gt;To use this feature, add &lt;code&gt;links&lt;/code&gt; section to frontmatter.&lt;/p&gt;
 &lt;p&gt;This page&amp;rsquo;s frontmatter:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
@@ -414,10 +626,10 @@ $$</description>
         </item>
         <item>
         <title>Search</title>
-        <link>http://localhost:57241/search/</link>
+        <link>http://localhost:1313/search/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:57241/search/</guid>
+        <guid>http://localhost:1313/search/</guid>
         <description></description>
         </item>
         
